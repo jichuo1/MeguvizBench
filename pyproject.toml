@@ -3,6 +3,8 @@ name = "meguvizbench"
 version = "0.1.0"
 description = "Evidence-based evaluation of software and verification tasks"
 requires-python = ">=3.12"
+license = "LicenseRef-AGPLNC-3.0-Strict"
+license-files = ["LICENSE"]
 dependencies = []
 
 [tool.uv]

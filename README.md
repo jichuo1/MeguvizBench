@@ -35,3 +35,7 @@ python -m meguvizbench self-check --backend docker --output .bench/docker-check
 先用零预算的 `platform_validation` 检查托管环境。启用真实模型后，手动运行 GitHub Actions 的「基准评测」，选择 `pilot / public-six / pilot-two / 2 / pilot`，填写新的稳定运行键。该组合计划 24 个试次。私有正式题集另用 `official / private` 和经审核的私有任务快照。
 
 部署、模型和私有归档配置见 [部署说明](docs/deployment.md)。现有题面、目录和对照结果见 [公开校准任务](tasks/examples/README.md)。分值、试次、预算、重评分及安全边界见 [评测协议](docs/protocol.md)。任务制作见 [任务制作指南](docs/task-authoring.md)。验证记录及未完成项见 [实施计划](docs/implementation.md)。
+
+## 许可证
+
+本项目采用 [AGPL-3.0 + NO CLAUDE Strict License (AGPLNC-3.0-Strict)](LICENSE)（`LicenseRef-AGPLNC-3.0-Strict`）。
